@@ -1,0 +1,38 @@
+{
+  "_setup_note": "Copy this to account-health.json and fill in your details. First run of /reddit-engage will also prompt you.",
+  "username": "",
+  "account_created": "",
+  "current_karma": {
+    "comment": 0,
+    "post": 0,
+    "total": 0,
+    "last_checked": ""
+  },
+  "promotional_ratio": {
+    "total_comments": 0,
+    "product_mentions": 0,
+    "ratio_percent": 0,
+    "target_max_percent": 5,
+    "notes": "We target 5% max, well under Reddit's 10% threshold. Buffer zone."
+  },
+  "posting_limits": {
+    "max_per_day": 10,
+    "max_per_session": 8,
+    "max_product_mentions_per_week": 2,
+    "min_minutes_between_posts": 2,
+    "max_minutes_between_posts": 5
+  },
+  "warmup_status": {
+    "phase": "not_started",
+    "phase_options": ["not_started", "warming", "ready", "active"],
+    "karma_target": 100,
+    "age_target_days": 30,
+    "ready_date": ""
+  },
+  "shadowban_check": {
+    "last_checked": "",
+    "status": "unknown",
+    "check_frequency": "weekly"
+  },
+  "daily_stats": []
+}

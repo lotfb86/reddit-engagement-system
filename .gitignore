@@ -1,0 +1,8 @@
+# Personal state — never commit your actual account data or logs
+.state/account-health.json
+.state/engagement-log.json
+.state/improvements.json
+
+# OS files
+.DS_Store
+Thumbs.db

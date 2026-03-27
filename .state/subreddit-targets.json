@@ -1,0 +1,125 @@
+{
+  "_setup_note": "This file is populated on first run. The skill will ask which subreddits to target.",
+  "tier_1_business": [
+    {
+      "name": "r/SaaS",
+      "url": "https://www.reddit.com/r/SaaS/",
+      "rules_summary": "Weekly feedback thread allows self-promo. Outside that thread, value-only.",
+      "min_karma": 50,
+      "tone": "founder-to-founder. Direct. Numbers matter. No fluff tolerated.",
+      "max_posts_per_week": 3,
+      "product_mention_ok": true,
+      "product_mention_context": "Only in weekly feedback thread or when directly answering 'what tools do you use' questions",
+      "notes": "One of the few subs where product mentions are somewhat tolerated if genuine"
+    },
+    {
+      "name": "r/Entrepreneur",
+      "url": "https://www.reddit.com/r/Entrepreneur/",
+      "rules_summary": "No direct self-promo. Value posts only. Has NooB Monday thread.",
+      "min_karma": 100,
+      "tone": "battle-tested founder. Share what actually worked, not theory.",
+      "max_posts_per_week": 3,
+      "product_mention_ok": false,
+      "product_mention_context": "Never pitch here. Only mention product if someone specifically asks what you're building.",
+      "notes": "1.8M+ members. Very active. Great for thought leadership."
+    },
+    {
+      "name": "r/startups",
+      "url": "https://www.reddit.com/r/startups/",
+      "rules_summary": "Zero tolerance for BS. Raw stories of wins and failures perform well.",
+      "min_karma": 100,
+      "tone": "honest, raw, no sugar coating. This sub respects authenticity above all.",
+      "max_posts_per_week": 2,
+      "product_mention_ok": false,
+      "product_mention_context": "Only when sharing genuine build journey with specific numbers and lessons",
+      "notes": "Highly engaged moderators. They will ban you fast if you smell promotional."
+    }
+  ],
+  "tier_2_technical": [
+    {
+      "name": "r/artificial",
+      "url": "https://www.reddit.com/r/artificial/",
+      "rules_summary": "Discussion-focused. Technical and philosophical AI discussions.",
+      "min_karma": 50,
+      "tone": "informed practitioner. Show you actually build with AI, not just talk about it.",
+      "max_posts_per_week": 2,
+      "product_mention_ok": false,
+      "product_mention_context": "Never. This is for ideas and discussion, not products.",
+      "notes": "Good for sharing opinions on AI trends and futures"
+    },
+    {
+      "name": "r/MachineLearning",
+      "url": "https://www.reddit.com/r/MachineLearning/",
+      "rules_summary": "Highly technical. Research-oriented. Low tolerance for hype.",
+      "min_karma": 200,
+      "tone": "technical, evidence-based. Don't claim things you can't back up.",
+      "max_posts_per_week": 1,
+      "product_mention_ok": false,
+      "product_mention_context": "Never unless sharing actual technical implementation details",
+      "notes": "Very smart audience. Don't try to BS here."
+    },
+    {
+      "name": "r/ChatGPT",
+      "url": "https://www.reddit.com/r/ChatGPT/",
+      "rules_summary": "General AI discussion. Mix of technical and casual users.",
+      "min_karma": 25,
+      "tone": "helpful power user. You know the tools better than most people here.",
+      "max_posts_per_week": 3,
+      "product_mention_ok": false,
+      "product_mention_context": "Only when comparing tools and being transparent about what you use/build",
+      "notes": "Large audience. Good for correcting misconceptions about AI capabilities."
+    },
+    {
+      "name": "r/ClaudeAI",
+      "url": "https://www.reddit.com/r/ClaudeAI/",
+      "rules_summary": "Claude-specific discussions. Tips, use cases, comparisons.",
+      "min_karma": 25,
+      "tone": "fellow power user. Share real workflows and techniques.",
+      "max_posts_per_week": 2,
+      "product_mention_ok": false,
+      "product_mention_context": "Can share how you use Claude in your agent builds, framed as technique sharing",
+      "notes": "Engaged community of actual Claude users"
+    }
+  ],
+  "tier_3_hobby": [
+    {
+      "name": "r/scifi",
+      "url": "https://www.reddit.com/r/scifi/",
+      "rules_summary": "Sci-fi discussion. Books, movies, shows, ideas.",
+      "min_karma": 10,
+      "tone": "fellow nerd. You've read all the books. You have opinions.",
+      "max_posts_per_week": 2,
+      "product_mention_ok": false,
+      "product_mention_context": "NEVER. This is your human side. Zero business here.",
+      "notes": "Ratio maintenance. Makes account look like a real person with hobbies."
+    },
+    {
+      "name": "r/lotr",
+      "url": "https://www.reddit.com/r/lotr/",
+      "rules_summary": "Lord of the Rings discussion.",
+      "min_karma": 10,
+      "tone": "passionate fan who's seen the movies too many times and read the books.",
+      "max_posts_per_week": 1,
+      "product_mention_ok": false,
+      "product_mention_context": "NEVER. Absolute zero.",
+      "notes": "Ratio maintenance. Genuine interest."
+    },
+    {
+      "name": "r/DunderMifflin",
+      "url": "https://www.reddit.com/r/DunderMifflin/",
+      "rules_summary": "The Office fan community.",
+      "min_karma": 10,
+      "tone": "casual fan. Drop references, enjoy the memes.",
+      "max_posts_per_week": 1,
+      "product_mention_ok": false,
+      "product_mention_context": "NEVER.",
+      "notes": "Ratio maintenance. Light engagement."
+    }
+  ],
+  "rotation_rules": {
+    "per_session_mix": "At least 1 tier_3 comment per session with 4+ total comments. Never a full session of only business subreddits.",
+    "per_week_ratio": "60% tier_1+tier_2, 40% tier_3. This keeps the overall account looking human.",
+    "never_same_sub_twice_in_row": true,
+    "cooldown_after_product_mention": "72 hours minimum before posting in that subreddit again"
+  }
+}
